@@ -1,3 +1,4 @@
+<img width="1910" height="903" alt="Screenshot 2026-12-25 205055" src="https://github.com/user-attachments/assets/888c02f9-9942-4421-a916-9bf483a1c208" />
 # Four-Corner-War
 
 A top-down arena battle game for the browser, in the style of old Flash games. Four armies start in the corners of a square arena, claim land, grab buffs and fight until one color is left.
